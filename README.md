@@ -1,109 +1,130 @@
-# Pilotage commercial – Ventes d'énergie B2B (Power BI)
+# Pilotage de la performance commerciale B2B – Énergie routière
 
-Tableau de bord Power BI de pilotage de la performance commerciale d'un réseau de stations
-fictif. Il s'adresse aux transporteurs routiers en France : gazole, AdBlue, HVO100, bio-GNV et recharge électrique.
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-1C2E79)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
-> **Données entièrement fictives**, générées pour ce projet (2024–2025, 320 clients, ~92 000 transactions).
-> Aucune donnée réelle d'entreprise n'est utilisée.
+## Description
 
-![Aperçu de la page Vue d'ensemble](apercu_dashboard.png)
+Ce tableau de bord Power BI sert à piloter l'activité commerciale d'un réseau d'énergie routière. Le réseau vend à des transporteurs français :
+- des énergies traditionnelles : gazole et AdBlue ;
+- des nouvelles énergies : HVO100, bioGNV et recharge électrique.
 
-## Questions métier traitées
+Il réunit sur une seule page le chiffre d'affaires, la marge, l'atteinte des objectifs par commercial, l'évolution des segments de clients et la transition vers les nouvelles énergies.
 
-1. Le chiffre d'affaires et la marge progressent-ils par rapport à l'année précédente ?
-2. Quels commerciaux atteignent leurs objectifs, et lesquels décrochent ?
-3. Quels segments de clients tirent la croissance, et lesquels reculent ?
-4. Quels clients sont en recul de plus de 30 % (risque de perte) ?
-5. À quel rythme progresse la part des nouvelles énergies (HVO, bio-GNV, électrique) ?
+> **Données simulées.** Les données commerciales réelles étant confidentielles, le jeu de données a été généré en Python. Il reproduit des comportements réalistes : saisonnalité, perte et gain de clients, objectifs commerciaux et montée des nouvelles énergies.
 
-## Contenu du dossier
+## Objectifs
 
-| Fichier | Contenu |
+Le tableau de bord répond aux questions que se pose une direction commerciale :
+
+- **Croissance** : le chiffre d'affaires et la marge progressent-ils par rapport à l'année précédente ?
+- **Performance** : quels commerciaux atteignent leurs objectifs ?
+- **Segments** : quels types de clients portent la croissance, et lesquels reculent ?
+- **Risque** : quels clients voient leur chiffre d'affaires baisser de plus de 30 % sur un an ?
+- **Transition énergétique** : à quel rythme progresse la part des nouvelles énergies ?
+
+## Aperçu du tableau de bord
+
+![Tableau de bord](images/dashboard.png)
+
+## Résultats clés (2025 vs 2024)
+
+| Indicateur | Valeur |
 |---|---|
-| `data/ventes.csv` | Table de faits : une ligne par transaction (date, client, produit, quantité, CA HT, marge HT) |
-| `data/clients.csv` | Clients : segment (taille de flotte), région, commercial, dates de contrat |
-| `data/produits.csv` | Produits : famille (traditionnelle / nouvelle énergie), unité, prix, taux de marge |
-| `data/commerciaux.csv` | Commerciaux et leur zone |
-| `data/objectifs.csv` | Objectif de CA mensuel par commercial |
-| `mesures_DAX.txt` | Toutes les mesures DAX, prêtes à copier-coller |
-| `apercu_dashboard.png` | Aperçu de la page à reproduire |
+| Chiffre d'affaires | **18,2 M€** (+4,3 %) |
+| Taux de marge brute | **5,1 %** (+0,1 pt) |
+| Atteinte des objectifs | **95 %** (objectif de 19,1 M€) |
+| Clients actifs | **318** (+28) |
+| Part des nouvelles énergies | **6,2 %** (+2,2 pts) |
 
-Les CSV utilisent le séparateur `;` et la virgule décimale (format français).
+**Enseignements :**
+- **Une croissance réelle mais en dessous de l'objectif** : seuls 2 commerciaux sur 6 dépassent leur objectif annuel.
+- **Les grands comptes progressent (+12,2 %) alors que les PME reculent (−1,5 %).** Les PME sont le levier prioritaire, avec une offre dédiée ou une campagne de réactivation.
+- **Les nouvelles énergies passent de 4 % à plus de 6 % du chiffre d'affaires en deux ans**, tirées par le HVO100.
+- **Le creux d'août est saisonnier** et revient chaque année : les objectifs mensuels doivent en tenir compte.
 
----
+## Architecture
 
-## Construire le dashboard pas à pas (1 à 2 h)
-
-### Étape 1 – Importer les données (10 min)
-
-1. Ouvrir **Power BI Desktop** (gratuit, Microsoft Store).
-2. **Accueil > Obtenir les données > Texte/CSV**, puis choisir `ventes.csv`.
-3. Dans la fenêtre d'aperçu, vérifier que le **délimiteur** est *Point-virgule* et cliquer sur **Transformer les données**.
-4. Dans Power Query, vérifier les types : `date` = *Date*, `quantite`, `ca_ht`, `marge_ht` = *Nombre décimal*.
-   Si les nombres apparaissent comme du texte : clic droit sur la colonne > **Modifier le type > À l'aide des paramètres régionaux** > *Nombre décimal*, *Français (France)*.
-5. Répéter pour les 4 autres CSV (`objectifs[mois]` = *Date*), puis **Fermer et appliquer**.
-
-### Étape 2 – Créer le calendrier et le modèle en étoile (15 min)
-
-1. **Modélisation > Nouvelle table**, puis coller le bloc `Calendrier` de `mesures_DAX.txt`.
-2. Clic droit sur `Calendrier` > **Marquer comme table de dates** (colonne `Date`).
-3. Trier `Calendrier[Mois]` par `Calendrier[N° mois]` (**Outils de colonne > Trier par colonne**).
-4. Dans la **vue Modèle**, créer les relations (toutes en *plusieurs-à-un*, filtrage *unique*) :
-
-```
-ventes[date]               → Calendrier[Date]
-ventes[id_client]          → clients[id_client]
-ventes[id_produit]         → produits[id_produit]
-clients[id_commercial]     → commerciaux[id_commercial]
-objectifs[mois]            → Calendrier[Date]
-objectifs[id_commercial]   → commerciaux[id_commercial]
+```mermaid
+flowchart LR
+    A[Fichiers CSV<br/>ventes, clients, produits,<br/>commerciaux, objectifs] --> B[Power Query<br/>import, typage, nettoyage]
+    B --> C[Modèle en étoile<br/>+ table Calendrier]
+    C --> D[Mesures DAX<br/>N-1, objectifs, alertes]
+    D --> E[Tableau de bord<br/>Power BI]
 ```
 
-### Étape 3 – Ajouter les mesures DAX (15 min)
+### Modèle de données
 
-1. **Accueil > Entrer des données**, nommer la table `_Mesures`, puis **Charger**.
-2. Sélectionner `_Mesures` > **Nouvelle mesure**, puis coller chaque mesure de `mesures_DAX.txt`, une par une.
-3. Appliquer les formats : euros sans décimale pour les montants, pourcentage à 1 décimale pour les taux.
+```mermaid
+erDiagram
+    Calendrier ||--o{ ventes : "Date"
+    clients ||--o{ ventes : id_client
+    produits ||--o{ ventes : id_produit
+    commerciaux ||--o{ clients : id_commercial
+    commerciaux ||--o{ objectifs : id_commercial
+    Calendrier ||--o{ objectifs : "mois"
+```
 
-### Étape 4 – Page 1 « Vue d'ensemble » (30 min)
+| Table | Lignes | Contenu |
+|---|---|---|
+| `ventes` | 91 846 | Transactions : date, client, produit, quantité, chiffre d'affaires, marge |
+| `clients` | 320 | Segment (taille de flotte), région, commercial, dates de contrat |
+| `produits` | 5 | Famille d'énergie, unité, prix, taux de marge |
+| `commerciaux` | 6 | Commerciaux et secteurs |
+| `objectifs` | 144 | Objectif mensuel de chiffre d'affaires par commercial (2024–2025) |
+| `Calendrier` | 731 | Table de dates DAX |
 
-Reproduire l'aperçu ci-dessus :
+## Mesures DAX
 
-| Visuel | Paramètres |
+L'ensemble des mesures est disponible dans [`dax/measures.dax`](dax/measures.dax).
+
+```dax
+CA HT N-1 = CALCULATE ( [CA HT], SAMEPERIODLASTYEAR ( Calendrier[Date] ) )
+
+Atteinte objectif % = DIVIDE ( [CA HT], [Objectif CA] )
+
+Clients en recul (>30 %) =
+COUNTROWS (
+    FILTER ( VALUES ( clients[id_client] ),
+        VAR ca = [CA HT]  VAR ca1 = [CA HT N-1]
+        RETURN ca1 > 0 && DIVIDE ( ca - ca1, ca1 ) < -0.3 ) )
+```
+
+Ces mesures reposent sur plusieurs techniques :
+- time intelligence ;
+- modification du contexte de filtre avec `CALCULATE` ;
+- transition de contexte ;
+- libellés dynamiques ;
+- mise en forme conditionnelle pilotée par des mesures.
+
+## Outils
+
+| Outil | Utilisation |
 |---|---|
-| 5 **cartes** (ou *Carte (nouvelle)*) | `CA HT`, `Taux de marge %`, `Atteinte objectif %`, `Clients actifs`, `Part nouvelles énergies %` – sous-titre : `Évolution CA %` |
-| **Graphique en courbes** | Axe X : `Calendrier[Mois]` · Valeurs : `CA HT` et `CA HT N-1` |
-| **Barres groupées horizontales** | Axe Y : `commerciaux[commercial]` · Valeurs : `CA HT`, `Objectif CA` (ou une *jauge* par commercial) |
-| **Graphique en aires** | Axe X : `Calendrier[Année-Mois]` · Valeur : `Part nouvelles énergies %` |
-| **Barres horizontales** | Axe Y : `clients[segment]` · Valeur : `Évolution CA %` – mise en forme conditionnelle : vert si > 0, orange si < 0 |
-| **Segments (slicers)** | `Calendrier[Année]` (sélection unique, 2025 par défaut), `clients[region]`, `produits[famille]` |
+| **Power BI Desktop** | Modélisation et visualisation |
+| **Power Query** | Import, typage et préparation des données |
+| **DAX** | Indicateurs, comparaisons sur un an, alertes |
+| **Python** (pandas, NumPy) | Génération du jeu de données simulé |
 
-Astuce de design : fond gris clair `#F6F7F9`, cartes blanches, une seule couleur principale (bleu `#1C2E79`),
-vert pour le positif et orange pour le négatif. Le thème se règle dans **Affichage > Thèmes > Personnaliser le thème actuel**.
+## Structure du dépôt
 
-### Étape 5 – Page 2 « Clients à risque » (20 min, optionnelle)
+```
+├── dashboard_ventes_energie.pbix   Rapport Power BI
+├── data/                           Jeu de données (CSV)
+├── dax/measures.dax                Mesures DAX
+├── scripts/generate_data.py        Générateur de données
+├── images/                         Captures du tableau de bord
+└── requirements.txt                Dépendances Python
+```
 
-- **Tableau** : `clients[client]`, `clients[segment]`, `commerciaux[commercial]`, `CA HT`, `CA HT N-1`, `Évolution CA %`,
-  filtré sur `Évolution CA %` < −30 % et trié par `CA HT N-1` décroissant.
-- **Carte** : `Clients en recul (>30 %)`.
-- **Carte choroplèthe ou barres** : `CA HT` par `clients[region]`.
+## Utilisation
 
-### Étape 6 – Publier le projet (10 min)
+1. Ouvrir `dashboard_ventes_energie.pbix` avec [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
+2. Si besoin, mettre à jour le chemin des données : **Transformer les données > Paramètres de la source de données**, puis indiquer le dossier `data/`.
 
-1. Enregistrer le fichier sous `dashboard_ventes_energie.pbix` dans ce dossier.
-2. Faire une capture d'écran de chaque page (remplacer `apercu_dashboard.png` par votre vraie capture).
-3. Créer un dépôt GitHub `dashboard-ventes-energie-b2b`, y déposer tout le dossier (`.pbix` compris).
+## Auteure
 
----
-
-## Ce que montrent les données (à reformuler à l'oral)
-
-- **Croissance de +4,3 % du CA en 2025**, mais **objectif atteint à 95 % seulement** : 4 commerciaux sur 6 sont sous leur objectif.
-- **Les grands comptes tirent la croissance (+12 %)**, alors que **les PME reculent (−1,5 %)**. Les PME sont le levier prioritaire, par exemple avec une offre ou une relance dédiée.
-- **Les nouvelles énergies passent de 4 % à plus de 6 % du CA en deux ans**, portées surtout par le HVO100 (plus de 70 % de ce CA). La recharge électrique monte en puissance, d'abord chez les grands comptes.
-- **Le creux d'août est récurrent** : il faut en tenir compte dans les objectifs mensuels plutôt que de le lire comme une contre-performance.
-
-## Compétences mobilisées
-
-Power BI Desktop · Power Query · modélisation en étoile · DAX (time intelligence, CALCULATE, mesures de ratio) ·
-mise en forme conditionnelle · storytelling de la donnée · analyse de performance commerciale.
+**Meriem Arour** – Master II Économétrie et Data Science, Aix-Marseille Université
+[LinkedIn](https://www.linkedin.com/in/meriem-arour/) · [GitHub](https://github.com/MeriemDataSc)
