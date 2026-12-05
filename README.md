@@ -3,7 +3,6 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-1C2E79)
 ![Power Query](https://img.shields.io/badge/Power%20Query-217346)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
 ## Description
 
@@ -13,7 +12,7 @@ Ce tableau de bord Power BI sert à piloter l'activité commerciale d'un réseau
 
 Il réunit sur une seule page le chiffre d'affaires, la marge, l'atteinte des objectifs par commercial, l'évolution des segments de clients et la transition vers les nouvelles énergies.
 
-> **Données simulées.** Les données commerciales réelles étant confidentielles, le jeu de données a été généré en Python. Il reproduit des comportements réalistes : saisonnalité, perte et gain de clients, objectifs commerciaux et montée des nouvelles énergies.
+> **Données simulées.** Les données commerciales réelles étant confidentielles, le jeu de données est fictif. Il reproduit des comportements réalistes : saisonnalité, perte et gain de clients, objectifs commerciaux et montée des nouvelles énergies.
 
 ## Objectifs
 
@@ -27,7 +26,7 @@ Le tableau de bord répond aux questions que se pose une direction commerciale :
 
 ## Aperçu du tableau de bord
 
-![Tableau de bord](images/dashboard.png)
+![Tableau de bord](apercu_dashboard.png)
 
 ## Résultats clés (2025 vs 2024)
 
@@ -78,7 +77,7 @@ erDiagram
 
 ## Mesures DAX
 
-L'ensemble des mesures est disponible dans [`dax/measures.dax`](dax/measures.dax).
+L'ensemble des mesures est disponible dans [`mesures_DAX.txt`](mesures_DAX.txt).
 
 ```dax
 CA HT N-1 = CALCULATE ( [CA HT], SAMEPERIODLASTYEAR ( Calendrier[Date] ) )
@@ -106,22 +105,20 @@ Ces mesures reposent sur plusieurs techniques :
 | **Power BI Desktop** | Modélisation et visualisation |
 | **Power Query** | Import, typage et préparation des données |
 | **DAX** | Indicateurs, comparaisons sur un an, alertes |
-| **Python** (pandas, NumPy) | Génération du jeu de données simulé |
 
 ## Structure du dépôt
 
 ```
-├── dashboard_ventes_energie.pbix   Rapport Power BI
-├── data/                           Jeu de données (CSV)
-├── dax/measures.dax                Mesures DAX
-├── scripts/generate_data.py        Générateur de données
-├── images/                         Captures du tableau de bord
-└── requirements.txt                Dépendances Python
+├── projet.pbix              Rapport Power BI
+├── data/                    Jeu de données (CSV)
+├── mesures_DAX.txt          Mesures DAX
+├── apercu_dashboard.png     Aperçu du tableau de bord
+└── README.md
 ```
 
 ## Utilisation
 
-1. Ouvrir `dashboard_ventes_energie.pbix` avec [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
+1. Ouvrir `projet.pbix` avec [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop).
 2. Si besoin, mettre à jour le chemin des données : **Transformer les données > Paramètres de la source de données**, puis indiquer le dossier `data/`.
 
 ## Auteure
