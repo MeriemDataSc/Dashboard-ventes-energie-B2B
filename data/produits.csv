@@ -1,0 +1,6 @@
+﻿id_produit;produit;famille;unite;prix_unitaire_ht;taux_marge
+P1;Gazole;Énergie traditionnelle;L;1.42;0.045
+P2;AdBlue;Énergie traditionnelle;L;0.62;0.22
+P3;HVO100;Nouvelle énergie;L;1.79;0.07
+P4;Bio-GNV;Nouvelle énergie;kg;1.55;0.09
+P5;Recharge électrique;Nouvelle énergie;kWh;0.42;0.16

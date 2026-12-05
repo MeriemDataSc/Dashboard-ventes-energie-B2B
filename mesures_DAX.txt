@@ -1,0 +1,73 @@
+// =====================================================================
+//  Mesures DAX – Dashboard ventes énergie B2B
+//  À créer dans une table vide nommée "_Mesures" (Accueil > Entrer des données > OK),
+//  puis Nouvelle mesure, et coller chaque bloc (une mesure = un bloc).
+// =====================================================================
+
+// ---------- 0. Table de dates (Modélisation > Nouvelle table) ----------
+Calendrier =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+    "Année", YEAR ( [Date] ),
+    "N° mois", MONTH ( [Date] ),
+    "Mois", FORMAT ( [Date], "mmm" ),
+    "Année-Mois", FORMAT ( [Date], "yyyy-mm" ),
+    "Trimestre", "T" & QUARTER ( [Date] )
+)
+// Puis : clic droit sur Calendrier > Marquer comme table de dates (colonne Date).
+// Trier la colonne "Mois" par "N° mois" (Outils de colonne > Trier par colonne).
+
+
+// ---------- 1. Chiffre d'affaires ----------
+CA HT = SUM ( ventes[ca_ht] )
+
+CA HT N-1 = CALCULATE ( [CA HT], SAMEPERIODLASTYEAR ( Calendrier[Date] ) )
+
+Évolution CA % = DIVIDE ( [CA HT] - [CA HT N-1], [CA HT N-1] )
+
+CA cumulé (YTD) = TOTALYTD ( [CA HT], Calendrier[Date] )
+
+
+// ---------- 2. Marge ----------
+Marge HT = SUM ( ventes[marge_ht] )
+
+Taux de marge % = DIVIDE ( [Marge HT], [CA HT] )
+
+
+// ---------- 3. Objectifs ----------
+Objectif CA = SUM ( objectifs[objectif_ca_ht] )
+
+Atteinte objectif % = DIVIDE ( [CA HT], [Objectif CA] )
+
+Écart à l'objectif = [CA HT] - [Objectif CA]
+
+
+// ---------- 4. Clients ----------
+Clients actifs = DISTINCTCOUNT ( ventes[id_client] )
+
+CA moyen par client = DIVIDE ( [CA HT], [Clients actifs] )
+
+Nb transactions = COUNTROWS ( ventes )
+
+// Clients dont le CA a baissé de plus de 30 % par rapport à la même période N-1
+Clients en recul (>30 %) =
+COUNTROWS (
+    FILTER (
+        VALUES ( clients[id_client] ),
+        VAR ca = [CA HT]
+        VAR ca1 = [CA HT N-1]
+        RETURN ca1 > 0 && DIVIDE ( ca - ca1, ca1 ) < -0.3
+    )
+)
+
+
+// ---------- 5. Transition énergétique ----------
+CA nouvelles énergies =
+CALCULATE ( [CA HT], produits[famille] = "Nouvelle énergie" )
+
+Part nouvelles énergies % = DIVIDE ( [CA nouvelles énergies], [CA HT] )
+
+
+// ---------- Formats conseillés ----------
+// CA, Marge, Objectif, Écart, CA moyen : Devise €, 0 décimale
+// Toutes les mesures en % : Pourcentage, 1 décimale

@@ -1,0 +1,321 @@
+﻿id_client;client;segment;region;id_commercial;date_debut_contrat;date_fin_contrat
+CL0001;Routiers Morel SAS;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0002;Logistique Masson;TPE (1-5 camions);Île-de-France;C02;2024-12-23;
+CL0003;Express Henry & Fils (003);PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0004;Express Blanc & Fils;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0005;Express Laurent Atlantique (005);TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0006;Transports Roux Express;Grand compte (50+ camions);Occitanie;C05;2024-04-20;
+CL0007;Logistique Masson Express (007);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0008;Routiers Laurent Express;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0009;Routiers Masson & Fils (009);TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0010;Messagerie Moreau Atlantique;TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0011;Fret Girard Sud;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0012;Transports Girard Services;Grand compte (50+ camions);Grand Est;C01;2024-11-20;
+CL0013;Fret Rousseau Services;PME (6-50 camions);Occitanie;C05;2024-01-01;2025-03-12
+CL0014;Transports Fournier Sud (014);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0015;Fret Picard SAS;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-04-29;
+CL0016;Routiers Bernard Express;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0017;Express Faure & Fils;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-09-14;
+CL0018;Messagerie Lambert Atlantique (018);TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0019;Transports Dupont Services;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;2025-05-08
+CL0020;Transports Fournier Sud (020);PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0021;Routiers Rousseau Sud;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0022;Messagerie Bernard Express (022);TPE (1-5 camions);Pays de la Loire;C04;2024-07-03;
+CL0023;Messagerie Robin Atlantique;Grand compte (50+ camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0024;Messagerie Masson Services;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0025;Fret Roux Atlantique;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0026;Logistique Morel Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0027;Express Blanc SAS;TPE (1-5 camions);Pays de la Loire;C04;2024-05-05;
+CL0028;Fret Fontaine Express;TPE (1-5 camions);Grand Est;C01;2025-08-12;
+CL0029;Messagerie Lefevre Services;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0030;Messagerie Muller Atlantique;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0031;Fret Lambert Express;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0032;Fret Girard;Grand compte (50+ camions);Grand Est;C01;2024-01-01;
+CL0033;Messagerie Fournier Sud;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-03-14;2025-08-11
+CL0034;Express Faure Atlantique;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0035;Messagerie Guerin;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0036;Fret Garnier SAS;TPE (1-5 camions);Île-de-France;C02;2024-01-01;2025-03-15
+CL0037;Express Moreau Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-12-18;2025-06-12
+CL0038;Logistique Picard Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;2025-04-14
+CL0039;Logistique Bonnet;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0040;Transports Lefevre Express;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0041;Transports Rousseau & Fils (041);TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;2025-11-26
+CL0042;Fret Blanc SAS;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0043;Express Garnier Services;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0044;Messagerie Masson & Fils (044);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0045;Messagerie Morel & Fils;PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0046;Messagerie Muller Express;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0047;Fret Perrin & Fils;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0048;Fret Rousseau & Fils;TPE (1-5 camions);Occitanie;C05;2024-11-11;
+CL0049;Logistique Muller;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0050;Messagerie Bonnet Express;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;2025-03-19
+CL0051;Messagerie Laurent;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0052;Fret Fournier & Fils;TPE (1-5 camions);Hauts-de-France;C01;2025-08-14;
+CL0053;Messagerie Dupont Express;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0054;Transports Perrin & Fils;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0055;Fret Roux Express (055);PME (6-50 camions);Grand Est;C01;2025-01-06;
+CL0056;Logistique Faure SAS;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0057;Fret Garnier & Fils;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0058;Logistique Fournier SAS;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0059;Fret Robin & Fils (059);TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0060;Routiers Masson & Fils (060);TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0061;Logistique Garnier & Fils;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0062;Fret Moreau;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0063;Fret Chevalier SAS;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;2025-04-13
+CL0064;Routiers Muller Services (064);PME (6-50 camions);Île-de-France;C02;2025-05-03;
+CL0065;Logistique Bonnet Express;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0066;Transports Lefevre SAS;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0067;Fret Lambert Atlantique (067);PME (6-50 camions);Occitanie;C05;2025-06-18;
+CL0068;Transports Mercier Atlantique;TPE (1-5 camions);Pays de la Loire;C04;2024-06-08;
+CL0069;Routiers Fournier Atlantique;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0070;Fret Mercier Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0071;Routiers Girard Express;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-12-19;
+CL0072;Fret Roux Express (072);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0073;Transports Chevalier;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-07-24;
+CL0074;Express Fournier Sud (074);TPE (1-5 camions);Occitanie;C05;2025-02-23;
+CL0075;Fret Fournier SAS;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2025-05-04;
+CL0076;Fret Bonnet Express;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0077;Express Lambert Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0078;Routiers Moreau Atlantique;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0079;Logistique Garnier Express;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0080;Transports Morel Express;PME (6-50 camions);Île-de-France;C02;2024-07-20;
+CL0081;Routiers Fontaine Services (081);PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0082;Transports Mercier & Fils;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0083;Logistique Moreau SAS;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0084;Messagerie Rousseau Express (084);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-11-05;
+CL0085;Express Lambert Services;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;2025-04-26
+CL0086;Fret Guerin Services;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;2025-04-13
+CL0087;Express Lambert SAS;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0088;Logistique Laurent & Fils;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0089;Logistique Robin;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0090;Express Lefevre Express;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0091;Fret Bernard Express;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0092;Transports Chevalier Atlantique;PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0093;Logistique Robin & Fils;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0094;Logistique Perrin Services;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0095;Logistique Picard Services;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0096;Messagerie Moreau SAS;PME (6-50 camions);Grand Est;C01;2024-01-01;
+CL0097;Messagerie Vidal Express;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0098;Fret Faure Services (098);TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0099;Logistique Guerin Services;TPE (1-5 camions);Grand Est;C01;2024-01-01;
+CL0100;Express Rousseau;Grand compte (50+ camions);Pays de la Loire;C04;2024-01-01;2025-08-12
+CL0101;Fret Vidal Sud;Grand compte (50+ camions);Occitanie;C05;2024-01-01;2025-06-14
+CL0102;Messagerie Rousseau Express (102);PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0103;Messagerie Lambert Express;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2025-03-07;
+CL0104;Express Muller Express;Grand compte (50+ camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0105;Routiers Morel & Fils;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0106;Messagerie Martin Atlantique;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0107;Express Muller Services;TPE (1-5 camions);Grand Est;C01;2024-01-01;
+CL0108;Routiers Bernard & Fils;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0109;Logistique Picard Sud;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-12-16;
+CL0110;Messagerie Perrin Express;Grand compte (50+ camions);Provence-Alpes-Côte d’Azur;C03;2024-08-27;2025-11-20
+CL0111;Transports Moreau SAS;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0112;Fret Robin & Fils (112);TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0113;Fret Faure & Fils;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0114;Logistique Garnier Sud;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0115;Fret Roux Sud;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0116;Messagerie Mercier Sud;PME (6-50 camions);Grand Est;C01;2024-01-01;2025-05-15
+CL0117;Express Robin Atlantique;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0118;Transports Vidal & Fils (118);PME (6-50 camions);Île-de-France;C02;2024-02-24;
+CL0119;Fret Fontaine SAS;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0120;Logistique Picard;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0121;Logistique Vidal Express;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0122;Transports Masson Services;PME (6-50 camions);Grand Est;C01;2024-01-01;
+CL0123;Transports Henry Sud (123);TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0124;Transports Garnier & Fils;TPE (1-5 camions);Grand Est;C01;2024-01-01;2025-08-03
+CL0125;Logistique Henry Sud;TPE (1-5 camions);Hauts-de-France;C01;2024-07-18;
+CL0126;Logistique Blanc & Fils (126);TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0127;Messagerie Garnier Services;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0128;Express Perrin Atlantique;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0129;Logistique Dupont & Fils;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0130;Transports Rousseau & Fils (130);PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0131;Transports Martin Services;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;2025-09-08
+CL0132;Express Henry Services;Grand compte (50+ camions);Pays de la Loire;C04;2024-01-01;
+CL0133;Logistique Henry Express;PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0134;Express Henry & Fils (134);TPE (1-5 camions);Grand Est;C01;2025-08-30;
+CL0135;Transports Durand & Fils (135);PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0136;Messagerie Lambert Sud;TPE (1-5 camions);Grand Est;C01;2024-09-10;
+CL0137;Messagerie Laurent & Fils;Grand compte (50+ camions);Pays de la Loire;C04;2024-01-01;
+CL0138;Fret Picard Atlantique;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0139;Routiers Faure Express (139);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0140;Transports Faure Sud;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-10-02;
+CL0141;Transports Mercier Services;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;2025-08-29
+CL0142;Express Blanc;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2025-01-07;
+CL0143;Express Bonnet Express;Grand compte (50+ camions);Pays de la Loire;C04;2024-01-01;
+CL0144;Express Moreau (144);PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0145;Messagerie Laurent Services;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2025-01-24;
+CL0146;Transports Robin Services;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0147;Fret Bernard Services (147);TPE (1-5 camions);Occitanie;C05;2025-04-17;
+CL0148;Logistique Girard Services;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0149;Messagerie Bernard Express (149);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-08-19;
+CL0150;Transports Robin Atlantique;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0151;Logistique Henry;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0152;Routiers Faure SAS;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0153;Express Fontaine Sud;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0154;Express Dupont Services (154);PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0155;Fret Morel Express;TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0156;Routiers Picard Express;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0157;Logistique Masson Express (157);TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0158;Logistique Fontaine & Fils;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0159;Express Perrin & Fils;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0160;Fret Perrin Sud;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0161;Routiers Martin Express;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0162;Messagerie Picard & Fils;Grand compte (50+ camions);Grand Est;C01;2024-01-01;
+CL0163;Routiers Muller SAS;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-08-16;
+CL0164;Fret Lambert Atlantique (164);TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0165;Fret Bernard Services (165);PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0166;Logistique Durand Atlantique;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0167;Fret Lambert Services;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0168;Transports Rousseau Sud;PME (6-50 camions);Grand Est;C01;2024-01-01;
+CL0169;Messagerie Dupont SAS;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0170;Express Vidal Sud;Grand compte (50+ camions);Nouvelle-Aquitaine;C05;2024-02-12;
+CL0171;Routiers Masson SAS;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0172;Logistique Masson & Fils (172);TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0173;Fret Faure Atlantique;TPE (1-5 camions);Occitanie;C05;2025-06-05;
+CL0174;Logistique Fontaine Services;Grand compte (50+ camions);Hauts-de-France;C01;2024-01-01;
+CL0175;Messagerie Lefevre;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0176;Fret Faure Services (176);TPE (1-5 camions);Nouvelle-Aquitaine;C05;2025-05-19;
+CL0177;Messagerie Blanc Sud;TPE (1-5 camions);Île-de-France;C02;2025-08-26;2025-10-17
+CL0178;Express Fournier Sud (178);Grand compte (50+ camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0179;Transports Roux SAS;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0180;Messagerie Mercier Express;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0181;Transports Morel SAS;PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0182;Fret Lefevre Services;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0183;Transports Muller Express;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0184;Express Rousseau Sud;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0185;Routiers Faure Express (185);PME (6-50 camions);Île-de-France;C02;2025-07-15;
+CL0186;Messagerie Mercier SAS (186);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0187;Logistique Bonnet Sud;TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0188;Fret Masson Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0189;Logistique Perrin & Fils;PME (6-50 camions);Île-de-France;C02;2024-07-20;2025-04-28
+CL0190;Fret Martin SAS (190);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0191;Routiers Roux Atlantique;Grand compte (50+ camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0192;Transports Lambert SAS (192);TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0193;Messagerie Picard Sud;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0194;Transports Fournier;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;2025-07-26
+CL0195;Fret Bernard Atlantique;TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;2025-10-19
+CL0196;Logistique Garnier;TPE (1-5 camions);Grand Est;C01;2024-01-01;
+CL0197;Routiers Morel Express;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0198;Transports Guerin Services;PME (6-50 camions);Occitanie;C05;2024-12-26;2025-11-06
+CL0199;Express Moreau (199);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0200;Logistique Vidal & Fils;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0201;Routiers Fontaine Services (201);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0202;Messagerie Guerin Express;Grand compte (50+ camions);Hauts-de-France;C01;2025-09-03;
+CL0203;Logistique Blanc & Fils (203);TPE (1-5 camions);Grand Est;C01;2024-01-01;2025-08-27
+CL0204;Transports Durand & Fils (204);TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0205;Transports Muller;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0206;Transports Vidal (206);TPE (1-5 camions);Hauts-de-France;C01;2024-07-04;
+CL0207;Transports Martin;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0208;Express Morel Express;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0209;Express Durand Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0210;Transports Lambert SAS (210);TPE (1-5 camions);Hauts-de-France;C01;2024-08-13;
+CL0211;Routiers Blanc Atlantique;PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0212;Fret Girard Services (212);PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0213;Messagerie Henry Sud;TPE (1-5 camions);Hauts-de-France;C01;2024-12-12;
+CL0214;Messagerie Guerin & Fils;PME (6-50 camions);Occitanie;C05;2024-09-30;
+CL0215;Fret Bernard & Fils;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0216;Fret Perrin Express;PME (6-50 camions);Grand Est;C01;2024-01-01;
+CL0217;Logistique Henry & Fils (217);TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0218;Messagerie Faure Express (218);TPE (1-5 camions);Grand Est;C01;2024-02-14;
+CL0219;Routiers Chevalier SAS;Grand compte (50+ camions);Grand Est;C01;2024-01-01;
+CL0220;Routiers Chevalier Atlantique;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0221;Routiers Mercier;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0222;Routiers Masson & Fils (222);TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0223;Logistique Masson & Fils (223);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2025-09-09;
+CL0224;Fret Chevalier Atlantique;Grand compte (50+ camions);Pays de la Loire;C04;2024-01-01;
+CL0225;Routiers Moreau SAS (225);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0226;Routiers Bonnet & Fils (226);Grand compte (50+ camions);Île-de-France;C02;2024-10-27;
+CL0227;Logistique Guerin Sud;TPE (1-5 camions);Île-de-France;C02;2024-05-17;
+CL0228;Logistique Lambert Sud;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2025-08-23;
+CL0229;Express Laurent Atlantique (229);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0230;Routiers Moreau SAS (230);TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0231;Messagerie Lambert Atlantique (231);TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0232;Express Chevalier Atlantique;TPE (1-5 camions);Grand Est;C01;2024-01-01;
+CL0233;Transports Masson Sud (233);Grand compte (50+ camions);Grand Est;C01;2025-07-06;
+CL0234;Transports Henry Sud (234);PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0235;Transports Vidal & Fils (235);Grand compte (50+ camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0236;Logistique Roux Express;PME (6-50 camions);Grand Est;C01;2024-11-24;2025-09-06
+CL0237;Messagerie Masson & Fils (237);TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0238;Routiers Morel Sud;PME (6-50 camions);Île-de-France;C02;2024-01-01;
+CL0239;Express Bernard Express;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0240;Routiers Fournier Sud;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0241;Fret Durand Atlantique;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0242;Messagerie Picard Services;PME (6-50 camions);Grand Est;C01;2024-01-01;
+CL0243;Fret Lefevre Sud;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-10-02;
+CL0244;Express Dupont Services (244);TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;2025-11-06
+CL0245;Messagerie Moreau;PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0246;Fret Girard Atlantique (246);PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0247;Fret Girard Services (247);PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0248;Fret Fournier Sud;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0249;Fret Vidal Services;TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0250;Express Roux Atlantique;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0251;Logistique Henry & Fils (251);PME (6-50 camions);Hauts-de-France;C01;2024-01-01;2025-08-29
+CL0252;Transports Durand Atlantique;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2025-04-29;
+CL0253;Transports Fontaine Sud;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0254;Fret Masson Sud;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0255;Messagerie Chevalier;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0256;Logistique Bonnet Services;PME (6-50 camions);Île-de-France;C02;2025-05-10;2025-12-01
+CL0257;Transports Durand Services;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0258;Routiers Laurent SAS;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0259;Express Garnier SAS;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0260;Fret Lambert SAS;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0261;Fret Blanc Express;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0262;Transports Faure & Fils;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;2025-04-07
+CL0263;Routiers Lefevre Sud;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0264;Transports Masson Sud (264);TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0265;Routiers Muller Services (265);Grand compte (50+ camions);Pays de la Loire;C04;2025-02-20;
+CL0266;Messagerie Faure Express (266);TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;2025-06-09
+CL0267;Logistique Guerin & Fils;TPE (1-5 camions);Grand Est;C01;2024-01-01;
+CL0268;Messagerie Rousseau Atlantique;TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0269;Express Masson Services;TPE (1-5 camions);Grand Est;C01;2024-01-01;
+CL0270;Transports Vidal (270);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;2025-04-02
+CL0271;Express Guerin Atlantique;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0272;Messagerie Mercier SAS (272);TPE (1-5 camions);Île-de-France;C02;2024-10-07;
+CL0273;Routiers Guerin & Fils;TPE (1-5 camions);Hauts-de-France;C01;2024-07-23;
+CL0274;Fret Girard Atlantique (274);PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-06-12;2025-03-27
+CL0275;Messagerie Faure SAS;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2025-03-07;
+CL0276;Routiers Roux & Fils;TPE (1-5 camions);Hauts-de-France;C01;2025-06-11;
+CL0277;Routiers Roux Services;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0278;Routiers Picard Atlantique;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0279;Messagerie Lefevre & Fils;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0280;Transports Blanc Atlantique;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0281;Express Durand Sud;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0282;Logistique Girard Atlantique;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-02-04;2025-07-15
+CL0283;Express Henry SAS;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0284;Messagerie Robin Express;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0285;Fret Henry SAS;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0286;Express Moreau Sud;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0287;Logistique Girard Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0288;Routiers Roux;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2025-06-25;2025-05-05
+CL0289;Logistique Durand Express;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0290;Routiers Bonnet & Fils (290);TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0291;Transports Vidal SAS;PME (6-50 camions);Nouvelle-Aquitaine;C05;2024-01-01;
+CL0292;Transports Laurent & Fils;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0293;Express Mercier & Fils;Grand compte (50+ camions);Pays de la Loire;C04;2024-01-01;
+CL0294;Messagerie Bernard (294);TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0295;Transports Picard Atlantique;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0296;Messagerie Martin;Grand compte (50+ camions);Occitanie;C05;2024-01-01;
+CL0297;Routiers Durand & Fils;Grand compte (50+ camions);Occitanie;C05;2024-10-31;
+CL0298;Express Dupont & Fils;PME (6-50 camions);Hauts-de-France;C01;2024-01-01;
+CL0299;Fret Fontaine Sud;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-07-23;
+CL0300;Fret Durand Sud;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;
+CL0301;Messagerie Lambert Services;PME (6-50 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0302;Transports Martin Sud;TPE (1-5 camions);Île-de-France;C02;2024-05-03;
+CL0303;Logistique Dupont Services;TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0304;Fret Bonnet Atlantique (304);TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0305;Transports Picard & Fils;PME (6-50 camions);Pays de la Loire;C04;2024-01-01;
+CL0306;Messagerie Fontaine;TPE (1-5 camions);Île-de-France;C02;2024-01-01;
+CL0307;Messagerie Garnier Atlantique;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;2025-06-27
+CL0308;Routiers Lefevre Services;PME (6-50 camions);Auvergne-Rhône-Alpes;C06;2025-08-22;2025-07-05
+CL0309;Fret Bonnet SAS;TPE (1-5 camions);Nouvelle-Aquitaine;C05;2024-07-25;
+CL0310;Routiers Fournier Express;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0311;Fret Robin & Fils (311);TPE (1-5 camions);Pays de la Loire;C04;2024-01-01;
+CL0312;Messagerie Bernard (312);TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0313;Fret Fournier Atlantique;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2024-01-01;2025-08-28
+CL0314;Fret Martin SAS (314);TPE (1-5 camions);Hauts-de-France;C01;2024-01-01;
+CL0315;Fret Bonnet Atlantique (315);TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2025-01-24;
+CL0316;Logistique Lambert Atlantique;TPE (1-5 camions);Auvergne-Rhône-Alpes;C06;2025-05-27;
+CL0317;Messagerie Girard Express;TPE (1-5 camions);Occitanie;C05;2024-01-01;
+CL0318;Logistique Chevalier;PME (6-50 camions);Occitanie;C05;2024-01-01;
+CL0319;Transports Mercier Sud;TPE (1-5 camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
+CL0320;Express Dupont Atlantique;Grand compte (50+ camions);Provence-Alpes-Côte d’Azur;C03;2024-01-01;
